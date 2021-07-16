@@ -1,0 +1,1 @@
+Green Juice Systems have the [**best outdoor solar lights**](https://www.greenjuicesystems.ch/collections/solar-lights) in the town. They are portable and very easy to handle. Get in touch with them to install your solar lights today.
