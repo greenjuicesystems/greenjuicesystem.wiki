@@ -1,0 +1,1 @@
+Shift to eco-friendly solar gadgets and get rid of electricity bills forever. Get your hands on a [**portable solar power generator**](https://www.greenjuicesystems.ch/collections/solar-power-generators) by Green Juice Systems.
