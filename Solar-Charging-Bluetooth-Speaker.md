@@ -1,0 +1,1 @@
+Get your hands on [**solar charging Bluetooth speakers**](https://www.greenjuicesystems.ch/collections/solar-speaker) by Green Juice Systems. They are waterproof, shockproof and dustproof speakers.
