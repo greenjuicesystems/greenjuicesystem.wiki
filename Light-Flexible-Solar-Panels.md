@@ -1,0 +1,1 @@
+[**Light flexible solar panels**](https://www.greenjuicesystems.ch/collections/solar-panels) will reduce the installation cost of your solar panel. Flexible solar panels require less labour compared to regular panels and they are very easy to handle. Contact Green Juice Systems to get yours.
