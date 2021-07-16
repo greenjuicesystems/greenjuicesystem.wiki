@@ -1,0 +1,1 @@
+Green Juice System's [**solar power bank**](https://www.greenjuicesystems.ch/collections/solar-power-banks) is an energy storage device that will obtain energy from the sun and you can use it to charge various gadgets such as mobile phones, tablets, and laptops etc.
