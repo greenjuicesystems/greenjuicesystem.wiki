@@ -1,0 +1,1 @@
+Green Juice Systems uses [**solar cell technology**](https://www.sassyshort.com/bern/business-development/andrew-iain-ronaldson) for their solar gadgets. Get in touch with them today to have a look at their amazing and easy to use portable solar gadgets.
