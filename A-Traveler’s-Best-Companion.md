@@ -1,0 +1,1 @@
+Frequent travelers face many challenges, one of them being the inability to charge their electronic devices such as mobile phones, cameras, music player, iPods and iPad, and other devices that are [**necessary for travelers**](https://greenjuicesystem.blogspot.com/2021/07/travel-solar-panels-travelers-best.html) like flash lights.
