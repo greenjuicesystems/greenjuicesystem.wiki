@@ -1,0 +1,1 @@
+Green Juice Systems is the best when it comes to [**solar panels for homes**](https://www.cybo.com/CH-biz/green-juice-systems). Their products range from solar chargers to Bluetooth speakers. They even provide portable solar panel setups.
