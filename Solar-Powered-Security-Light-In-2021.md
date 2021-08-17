@@ -1,0 +1,1 @@
+The benefits of the [**solar sensor lights in 2021**](https://greenjuicesystems.tumblr.com/post/659395403016519680/benefits-of-the-solar-powered-security-light-in) are highly influential in various sectors. There are numerous reasons where you can convince to use solar-powered security lights.
