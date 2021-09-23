@@ -1,0 +1,1 @@
+[**Solar generators**](https://greenjuicesystems.tumblr.com/post/663115636323516416/save-electricity-charges-by-getting-the-best-solar) are best used for charging devices and running small appliances. They’re a great source of backup power for a boating or RV camping trip because of their portability, plus they’re clean and don’t require you to keep lots of fuel on hand.
