@@ -1,0 +1,1 @@
+When we [**travel outdoors**](https://telegra.ph/Outshine-Adversity-with-Best-Selling-Portable-Solar-Power-Generator-11-24), we seek enjoyment and hope for a quality time for our family, but darkness and wilderness can prove to be party poopers.
