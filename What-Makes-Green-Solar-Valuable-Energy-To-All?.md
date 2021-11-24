@@ -1,0 +1,1 @@
+As long as humans live on this planet, the Sun will never fail to shine. So, from that standpoint, solar energy will be endlessly available to us.  The Sun delivers the total [energy to the earth](https://greenjuicesystems.tumblr.com/post/668714254543765504/what-makes-green-solar-valuable-energy-to-all).
