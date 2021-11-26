@@ -1,0 +1,1 @@
+Stop struggling with your phone's battery and start using a [**solar fast charger**](https://www.greenjuicesystems.ch/pages/solar-charger) by Green Juice Systems. They are very handy and portable. Contact them to get yours today.
