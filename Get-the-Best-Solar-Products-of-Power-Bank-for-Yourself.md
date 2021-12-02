@@ -1,0 +1,1 @@
+A solar power bank is an energy storage device that obtains [**energy**](https://www.evernote.com/shard/s727/sh/95abb166-e17a-872f-bedb-5d7adb9d8449/c4aeac47f279c5c8a38aef4f0510f38e) from the sun and uses it to charge/power various electronic gadgets, like phones, tablets, laptops, torches, bulbs, televisions, etc.
