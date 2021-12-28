@@ -1,0 +1,1 @@
+Not only is solar power good for the environment, but you can earn money selling back excess power to the grid. While costs have come down over the past years, installation and [**maintenance of solar panels**](https://telegra.ph/Get-the-Best-Services-of-Solar-Energy-for-Yourself-12-28) can be quite costly.
