@@ -1,0 +1,1 @@
+Whether you go camping a lot, biking, hiking, or otherwise just enjoy time outside, the best way to bring along your tunes is through a [**Bluetooth speaker**](https://greenjuicesystems.tumblr.com/post/673695575917625344/get-the-best-speakers-of-solar-power-for-yourself) anymore. They connect to your devices super easy without those messy cables.
