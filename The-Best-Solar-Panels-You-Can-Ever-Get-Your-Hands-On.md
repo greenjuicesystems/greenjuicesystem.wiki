@@ -1,0 +1,1 @@
+[**Solar power systems**](https://telegra.ph/The-Best-Solar-Panels-You-Can-Ever-Get-Your-Hands-On-01-20) derive clean, pure energy from the sun. Installing solar panels on your home helps combat greenhouse gas emissions and reduces our collective dependence on fossil fuel. Traditional electricity is sourced from fossil fuels such as coal and natural gas.
