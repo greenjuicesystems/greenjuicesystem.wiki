@@ -1,0 +1,1 @@
+Today our [**natural resources**](https://www.evernote.com/shard/s727/sh/7357a783-eaf8-18fa-ab77-5d23d1542a16/2ed1b7a6f5c759c9c294d73b2e9e4ab9) such as coal, petrol, and water are depleting at an alarming rate. Due to this, many businesses, factories, and communities are focusing on renewable resources that are abundant in our environment.
