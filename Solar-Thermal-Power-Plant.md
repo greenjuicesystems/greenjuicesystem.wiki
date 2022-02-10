@@ -1,0 +1,1 @@
+Green Juice Systems offers you a [**solar thermal power plant**](https://about.me/greenjuicesystems). If you want to reduce pollution and the impacts of global warming, then we have to go towards renewable energy.
