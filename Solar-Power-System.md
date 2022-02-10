@@ -1,0 +1,1 @@
+We have brought the [**Solar Power System**](http://asdhub.org/listing/61fe233622e06.html) for you. This system comes with solar panels with an inverter to convert the current from DC to AC. Therefore we can use it to run all our home appliances.
