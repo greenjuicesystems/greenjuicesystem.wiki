@@ -1,0 +1,1 @@
+The best solar-powered speakers have double the battery power, using both traditional outlet charging and [**solar charging**](https://greenjuicesystems.tumblr.com/post/676429619107414016/the-best-bluetooth-speaker-you-can-ever-get-of) to make sure you’re never out of juice. For example, while in the sunlight, the speaker will be charging and getting the power it needs to play.
