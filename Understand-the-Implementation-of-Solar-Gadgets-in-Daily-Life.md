@@ -1,0 +1,1 @@
+Energy is highly beneficial in daily life to carry out numerous functions. It is more like we cannot survive without [**electronic devices**](https://www.evernote.com/shard/s727/sh/aab17fce-94f7-68c2-0438-4deb9bb0e22b/386d5fe672a7bf412088084a1046fe75) and the internet, using tremendous amounts of energy.
