@@ -1,0 +1,1 @@
+Green Juice Systems offers high efficient [**solar panels in Switzerland**](https://www.dennisdemo.com/bern/sundlauenen/local-services/green-juice-systems). We provide fast charging solar panels with maximum power output to ensure the best power supply for your home appliances.
