@@ -1,0 +1,1 @@
+Green Juice Systems provides fast charging [**outdoor solar panels in Switzerland**](https://www.whatsyourhours.com/canton-of-bern/bern/electrician/green-juice-systems). It provides you with clean and eco-friendly energy for your home appliances.
