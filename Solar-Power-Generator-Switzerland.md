@@ -1,0 +1,1 @@
+We are the top supplier of [**solar power generators in Switzerland**](https://www.spotspan.com/switzerland/interlaken/other/andrew-iain-ronaldson/bern/3800). These generators convert solar energy into alternating current for optimum performance of your electronic appliances.
